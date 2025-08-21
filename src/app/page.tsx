@@ -7,7 +7,9 @@ export default function Home() {
       <div className="flex gap-3">
         <a href="/users" className="px-4 py-2 rounded bg-blue-600 text-white">Users</a>
         <a href="/payments" className="px-4 py-2 rounded bg-gray-800 text-white">Payments</a>
+        <a href="/invoices/new" className="px-3 py-2 rounded bg-blue-600 text-white">New Invoice</a>
       </div>
+
     </main>
   );
 }
